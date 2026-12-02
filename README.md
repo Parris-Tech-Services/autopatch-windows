@@ -42,6 +42,10 @@ python recovery_drill.py --owned-personal-device --original path/to/safe-test-fi
 
 The [CodeQL security workflow](.github/workflows/source-security-codeql.yml) analyses this owned public repository's Python and JavaScript/Cloudflare code on pushes and pull requests, using GitHub's open-source code scanning. It searches for suspicious first-party source patterns that dependency scanners do not cover. Results appear under GitHub **Security → Code scanning**; they are research findings until validated, **not automatically confirmed zero-days**, and the workflow never updates devices or merges PRs. The private JoshDashboard4 AutoPatch coordinator owns the broader discovery-to-deployment lifecycle.
 
+## Documentation quality advisory
+
+Changes to this README run the pinned [AntiSlop advisory](https://github.com/Parris-Tech-Services/AntiSlop). It reports aggregate editorial signals only; it does not alter CodeQL, device checks, patch decisions, or release gates. The workflow reads only this public README and never targets device reports or host evidence.
+
 ## Fedora / Linux
 
 Read-only check for a Fedora-family computer. Needs only the python3 that Fedora already has. One line in a terminal:
